@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>แป๋วนมนัว - ร้านนมสไตล์เรโทรสุดอบอุ่น</title>
+    <meta name="description" content="ร้านแป๋วนมนัว เสิร์ฟนมสดแท้และเมนูขนมหวานในบรรยากาศเรโทร คลาสสิก อบอุ่น เป็นกันเอง">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&family=Mitr:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo-wrapper">
+                <img src="./logo.png" alt="โลโก้ แป๋วนมนัว" class="logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero" data-i18n="nav_home">หน้าแรก</a></li>
+                <li><a href="#menu" data-i18n="nav_menu">เมนูแนะนำ</a></li>
+                <li><a href="#gallery" data-i18n="nav_gallery">บรรยากาศ</a></li>
+            </ul>
+            <div class="lang-toggle">
+                <button id="lang-btn" class="btn-lang">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <!-- We use one of the atmosphere images as the hero background -->
+        <div class="hero-bg" style="background-image: url('./บรรยากาศในร้าน/493940943_2527267730945907_8741123150059989016_n.jpg');"></div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <img src="./logo.png" alt="แป๋วนมนัว" class="hero-logo animate-fade-in">
+            <h1 class="headline animate-slide-up" data-i18n="hero_headline">รสชาติแห่งความทรงจำ หวานหอม กลมกล่อม ทุกแก้ว</h1>
+            <p class="sub-headline animate-slide-up-delay" data-i18n="hero_sub">สัมผัสความอบอุ่นสไตล์เรโทร พร้อมเสิร์ฟนมสดแท้และขนมอร่อยๆ ในบรรยากาศสุดคลาสสิก</p>
+            <a href="#menu" class="btn btn-primary animate-slide-up-delay-2" data-i18n="hero_btn">ดูเมนูของเรา</a>
+        </div>
+    </section>
+
+    <!-- Menu Highlight Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="menu_header">เมนูแนะนำ</h2>
+                <p data-i18n="menu_sub">ความอร่อยที่ต้องลองประจำร้านแป๋วนมนัว</p>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Menu Item 1 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <span class="discount-badge">-10%</span>
+                        <img src="./เมนูร้าน/44318093_775478239458207_3282462492936110080_n.jpg" alt="เมนู 1">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_1">ปังปิ้งช็อกโกแลต</h3>
+                        <p class="price"><del>฿45</del> <span class="new-price">฿40.50</span></p>
+                    </div>
+                </div>
+                <!-- Menu Item 2 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="./เมนูร้าน/44342331_775477832791581_5534039281854578688_n.jpg" alt="เมนู 2">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_2">นมชมพูปั่น</h3>
+                        <p class="price">฿50</p>
+                    </div>
+                </div>
+                <!-- Menu Item 3 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <span class="discount-badge">-10%</span>
+                        <img src="./เมนูร้าน/492412841_2527023350970345_4918805182070823305_n.jpg" alt="เมนู 3">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_3">ปังปิ้งแยมส้ม</h3>
+                        <p class="price"><del>฿40</del> <span class="new-price">฿36</span></p>
+                    </div>
+                </div>
+                <!-- Menu Item 4 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="./เมนูร้าน/493473120_2528534147485932_1438962868243656304_n.jpg" alt="เมนู 4">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_4">ชาไทยนมสด</h3>
+                        <p class="price">฿55</p>
+                    </div>
+                </div>
+                <!-- Menu Item 5 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <span class="discount-badge">-10%</span>
+                        <img src="./เมนูร้าน/493540617_2527023530970327_8570458719034524791_n.jpg" alt="เมนู 5">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_5">ปังปิ้งไมโลภูเขาไฟ</h3>
+                        <p class="price"><del>฿60</del> <span class="new-price">฿54</span></p>
+                    </div>
+                </div>
+                <!-- Menu Item 6 -->
+                <div class="menu-card">
+                    <div class="menu-img-wrapper">
+                        <img src="./เมนูร้าน/492942909_2528367987502548_811911000064678643_n.jpg" alt="เมนู 6">
+                    </div>
+                    <div class="menu-info">
+                        <h3 data-i18n="menu_6">ปังเย็นสังขยา</h3>
+                        <p class="price">฿45</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <a href="#" class="btn btn-outline" data-i18n="menu_btn">ดูเมนูทั้งหมด</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Atmosphere / Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-i18n="gallery_header">บรรยากาศสุดคลาสสิก</h2>
+                <p data-i18n="gallery_sub">มุมโปรดของคุณที่แป๋วนมนัว</p>
+                <div class="divider"></div>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item item-large">
+                    <img src="./บรรยากาศในร้าน/492549908_2527277360944944_1235157329857653281_n.jpg" alt="บรรยากาศร้าน 1">
+                    <div class="gallery-overlay"><span data-i18n="gallery_1">มุมสบายๆ</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./บรรยากาศในร้าน/461514505_2344750892530926_8616067714999523478_n.jpg" alt="บรรยากาศร้าน 2">
+                    <div class="gallery-overlay"><span data-i18n="gallery_2">หน้าร้าน</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./บรรยากาศในร้าน/492518988_2527277434278270_2006123765050258299_n.jpg" alt="บรรยากาศร้าน 3">
+                    <div class="gallery-overlay"><span data-i18n="gallery_3">ที่นั่งชิลล์</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="./บรรยากาศในร้าน/494147542_2529628654043148_5498278050551664507_n.jpg" alt="บรรยากาศร้าน 4">
+                    <div class="gallery-overlay"><span data-i18n="gallery_4">คลาสสิกเรโทร</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer & CTA -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-info">
+                <img src="./logo.png" alt="แป๋วนมนัว โลโก้" class="footer-logo">
+                <p data-i18n="footer_info">ร้านแป๋วนมนัว - เติมความหวานให้ทุกวันของคุณ ด้วยเครื่องดื่มและขนมสูตรพิเศษ</p>
+            </div>
+            <div class="footer-contact">
+                <h3 data-i18n="footer_contact">ติดต่อเรา</h3>
+                <p>📍 <span data-i18n="footer_address">ที่อยู่ร้าน แป๋วนมนัว</span></p>
+                <p>🕒 <span data-i18n="footer_hours">เปิดบริการทุกวัน 16:00 - 23:00 น.</span></p>
+                <p>📞 <span data-i18n="footer_tel">โทร: 08X-XXX-XXXX</span></p>
+                <p>📱 Line: @paewnomnua</p>
+                <p>📘 Facebook: <a href="https://www.facebook.com/nattawadee.wiang/" target="_blank" rel="noopener noreferrer" style="margin-left: 5px; color: var(--color-accent); text-decoration: none;">แป๋วนมนัว</a></p>
+            </div>
+            <div class="footer-cta">
+                <h3 data-i18n="footer_cta_title">พร้อมสั่งความอร่อย?</h3>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary" data-i18n="footer_cta_1">สั่งเดลิเวอรี่</a>
+                    <a href="#" class="btn btn-outline footer-btn-outline" data-i18n="footer_cta_2">ดูแผนที่ร้าน</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footer_copy">&copy; 2026 แป๋วนมนัว (Paew Nom Nua). All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
